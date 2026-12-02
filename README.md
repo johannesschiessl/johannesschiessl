@@ -1,4 +1,4 @@
-Founder @ Memorics & 17 y/o student
+Founder @ Memorics & 18 y/o student
 
 I build (web) apps - mostly with Typescript, React and Convex. I like to experiment with AI.
 
